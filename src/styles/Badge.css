@@ -1,0 +1,13 @@
+/* Estilo Único para todas las Categorías */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  /* Colores basados en tu captura de "Electrónica" */
+  background-color: #e6f6ff; /* Azul muy claro */
+  color: #0070f3;           /* Azul vibrante */
+  border: 1px solid #b3dbff; /* Borde sutil */
+  text-transform: capitalize; /* Asegura que empiece con Mayúscula */
+}

@@ -1,0 +1,44 @@
+/* Bloque */
+.search-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 500px;
+  margin: 1rem 0;
+}
+
+/* Elementos */
+.search-group__icon {
+  position: absolute;
+  left: 15px;
+  color: #a0aec0;
+}
+
+.search-group__input {
+  width: 100%;
+  padding: 12px 40px; 
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.search-group__input:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+  outline: none;
+}
+
+.search-group__clear {
+  position: absolute;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #a0aec0;
+  cursor: pointer;
+}
+
+.search-group__clear:hover {
+  color: #e53e3e;
+}

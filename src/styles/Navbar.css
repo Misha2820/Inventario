@@ -1,0 +1,69 @@
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Logo a la izquierda, resto a la derecha */
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 0.8rem 2rem;
+  color: white;
+}
+
+.navbar__logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4da3ff;
+  text-decoration: none;
+}
+
+.navbar__content {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Espacio entre links y sección de usuario */
+}
+
+.navbar__links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px; /* Espacio entre cada link */
+}
+
+.navbar__links a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.navbar__links a:hover {
+  color: #4da3ff;
+}
+
+.navbar__user-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-left: 1px solid #444; /* Línea divisoria sutil */
+  padding-left: 20px;
+}
+
+.user-name {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.btn-logout {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.btn-logout:hover {
+  background-color: #e60000;
+  transform: scale(1.05);
+}

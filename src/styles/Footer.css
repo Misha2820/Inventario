@@ -1,0 +1,61 @@
+.footer {
+  background-color: #2d3748;
+  color: #edf2f7;
+  padding: 2rem 0;
+  margin-top: 4rem;
+  border-top: 4px solid #4a5568;
+}
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 0 1.5rem;
+}
+
+.footer__text {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.footer__meta {
+  font-size: 0.8rem;
+  color: #a0aec0;
+  margin: 0.2rem 0;
+}
+
+/* Modificador para el indicador de estado */
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.status-badge__dot {
+  width: 10px;
+  height: 10px;
+  background-color: #48bb78; /* Verde */
+  border-radius: 50%;
+  box-shadow: 0 0 8px #48bb78;
+}
+
+.status-badge__label {
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.footer__list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer__list-item {
+  font-size: 0.85rem;
+  color: #63b3ed;
+  cursor: pointer;
+  margin-bottom: 0.3rem;
+}
